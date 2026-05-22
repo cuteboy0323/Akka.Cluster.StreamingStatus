@@ -4,7 +4,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <AkkaHostingVersion>1.5.40</AkkaHostingVersion>
+    <AkkaHostingVersion>1.5.68</AkkaHostingVersion>
     <PbmVersion>1.4.4</PbmVersion>
   </PropertyGroup>
 
